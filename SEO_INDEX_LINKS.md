@@ -1,6 +1,6 @@
-# SHIFT8.IN SEO Index Links
+# Zymar.IN SEO Index Links
 
-These are the full HTTP URLs for all indexable routes in the SHIFT8 app.
+These are the full HTTP URLs for all indexable routes in the Zymar app.
 
 ## Main pages
 - https://shift8.in/

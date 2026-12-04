@@ -9,18 +9,18 @@ import { Truck, MapPin, CheckCircle2, Package, Clock, ArrowRight } from "lucide-
 export const Route = createFileRoute("/track")({
   head: () => ({
     meta: [
-      { title: "Track Your Move — SHIFT8 Movers & Packers" },
+      { title: "Track Your Move — Zymar Movers & Packers" },
       { name: "robots", content: "noindex,nofollow" },
       {
         name: "description",
         content:
-          "Live tracking for your SHIFT8 shipment. Enter your tracking code to see current status and location.",
+          "Live tracking for your Zymar shipment. Enter your tracking code to see current status and location.",
       },
-      { property: "og:title", content: "Track Your Move — SHIFT8" },
-      { property: "og:description", content: "Live tracking for your SHIFT8 shipment." },
+      { property: "og:title", content: "Track Your Move — Zymar" },
+      { property: "og:description", content: "Live tracking for your Zymar shipment." },
       { name: "twitter:card", content: "summary" },
-      { name: "twitter:title", content: "Track Your Move — SHIFT8" },
-      { name: "twitter:description", content: "Live tracking for your SHIFT8 shipment." },
+      { name: "twitter:title", content: "Track Your Move — Zymar" },
+      { name: "twitter:description", content: "Live tracking for your Zymar shipment." },
     ],
   }),
   component: TrackPage,

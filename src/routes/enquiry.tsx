@@ -9,19 +9,19 @@ import { CheckCircle2, Send } from "lucide-react";
 export const Route = createFileRoute("/enquiry")({
   head: () => ({
     meta: [
-      { title: "Get a Free Moving Quote — SHIFT8 Movers & Packers" },
+      { title: "Get a Free Moving Quote — Zymar Movers & Packers" },
       {
         name: "description",
         content:
-          "Get a free, no-obligation moving quote from SHIFT8 — packers and movers across India. House shifting, office relocation and intercity moving.",
+          "Get a free, no-obligation moving quote from Zymar — packers and movers across India. House shifting, office relocation and intercity moving.",
       },
-      { property: "og:title", content: "Get a Free Moving Quote — SHIFT8" },
+      { property: "og:title", content: "Get a Free Moving Quote — Zymar" },
       {
         property: "og:description",
         content: "Quick enquiry form — free moving quote across India.",
       },
       { name: "twitter:card", content: "summary" },
-      { name: "twitter:title", content: "Get a Free Moving Quote — SHIFT8" },
+      { name: "twitter:title", content: "Get a Free Moving Quote — Zymar" },
       { name: "twitter:description", content: "Quick enquiry form — instant quote." },
     ],
   }),

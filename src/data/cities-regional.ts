@@ -1,6 +1,6 @@
 import type { CityInfo } from "./types";
 
-// Regional national cities where SHIFT8 arranges relocation services.
+// Regional national cities where Zymar arranges relocation services.
 
 export const REGIONAL_CITIES: CityInfo[] = [
   {
@@ -10,7 +10,7 @@ export const REGIONAL_CITIES: CityInfo[] = [
     state: "Gujarat",
     isNational: true,
     intro:
-      "Ahmedabad's SG Highway corridor is packed with new towers, while its inner city keeps older neighbourhoods with character. SHIFT8 arranges packers and movers in Ahmedabad for both worlds.",
+      "Ahmedabad's SG Highway corridor is packed with new towers, while its inner city keeps older neighbourhoods with character. Zymar arranges packers and movers in Ahmedabad for both worlds.",
     areas: [
       "Satellite",
       "SG Highway",
@@ -49,7 +49,7 @@ export const REGIONAL_CITIES: CityInfo[] = [
     state: "Rajasthan",
     isNational: true,
     intro:
-      "Jaipur blends walled-city lanes with wide new colonies like Vaishali Nagar and Mansarovar. SHIFT8 arranges packers and movers in Jaipur for houses, flats and offices.",
+      "Jaipur blends walled-city lanes with wide new colonies like Vaishali Nagar and Mansarovar. Zymar arranges packers and movers in Jaipur for houses, flats and offices.",
     areas: [
       "Vaishali Nagar",
       "C-Scheme",
@@ -87,7 +87,7 @@ export const REGIONAL_CITIES: CityInfo[] = [
     state: "Uttar Pradesh",
     isNational: true,
     intro:
-      "Lucknow's planned sectors of Gomti Nagar sit beside the compact lanes of the old city. SHIFT8 arranges packers and movers in Lucknow for both.",
+      "Lucknow's planned sectors of Gomti Nagar sit beside the compact lanes of the old city. Zymar arranges packers and movers in Lucknow for both.",
     areas: [
       "Gomti Nagar",
       "Hazratganj",
@@ -125,7 +125,7 @@ export const REGIONAL_CITIES: CityInfo[] = [
     state: "Chandigarh",
     isNational: true,
     intro:
-      "Chandigarh's planned sectors, plus Mohali and Panchkula, form a tricity where moves are tidy and well-governed. SHIFT8 arranges packers and movers in Chandigarh for homes and offices.",
+      "Chandigarh's planned sectors, plus Mohali and Panchkula, form a tricity where moves are tidy and well-governed. Zymar arranges packers and movers in Chandigarh for homes and offices.",
     areas: [
       "Sector 17",
       "Sector 22",
@@ -164,7 +164,7 @@ export const REGIONAL_CITIES: CityInfo[] = [
     state: "Madhya Pradesh",
     isNational: true,
     intro:
-      "Indore's new colonies on AB Road and beyond are home to plenty of flat and house moves. SHIFT8 arranges packers and movers in Indore with the same standards as its metros.",
+      "Indore's new colonies on AB Road and beyond are home to plenty of flat and house moves. Zymar arranges packers and movers in Indore with the same standards as its metros.",
     areas: ["Vijay Nagar", "AB Road", "Scheme 140", "New Palasia", "Rau", "LIG", "Sudama Nagar"],
     notes: [
       "Indore's newer developments are truck-friendly, with wide colony roads and clear society entry rules.",
@@ -194,7 +194,7 @@ export const REGIONAL_CITIES: CityInfo[] = [
     state: "Madhya Pradesh",
     isNational: true,
     intro:
-      "Bhopal's lake-lined localities and BHEL township make for steady, structured moves. SHIFT8 arranges packers and movers in Bhopal for homes and offices.",
+      "Bhopal's lake-lined localities and BHEL township make for steady, structured moves. Zymar arranges packers and movers in Bhopal for homes and offices.",
     areas: [
       "MP Nagar",
       "Arera Colony",
@@ -232,7 +232,7 @@ export const REGIONAL_CITIES: CityInfo[] = [
     state: "Bihar",
     isNational: true,
     intro:
-      "Patna combines planned colonies like Kankarbagh and Patliputra with older city lanes. SHIFT8 arranges packers and movers in Patna, including long-distance moves across India.",
+      "Patna combines planned colonies like Kankarbagh and Patliputra with older city lanes. Zymar arranges packers and movers in Patna, including long-distance moves across India.",
     areas: [
       "Kankarbagh",
       "Boring Road",

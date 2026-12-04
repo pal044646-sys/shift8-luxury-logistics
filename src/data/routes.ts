@@ -1,6 +1,6 @@
 import type { DestinationInfo, NationalRouteInfo } from "./types";
 
-// Intercity route pages. Only high-demand routes SHIFT8 genuinely serves are
+// Intercity route pages. Only high-demand routes Zymar genuinely serves are
 // listed — no bulk/duplicate route generation.
 
 export const ROUTES: NationalRouteInfo[] = [
@@ -11,7 +11,7 @@ export const ROUTES: NationalRouteInfo[] = [
     km: 1400,
     time: "2 days",
     intro:
-      "Delhi to Mumbai is one of India's busiest relocation corridors, moving families, working professionals and businesses between the capital and the financial capital. SHIFT8 runs this route on dedicated, GPS-tracked vehicles with door-to-door delivery at both ends.",
+      "Delhi to Mumbai is one of India's busiest relocation corridors, moving families, working professionals and businesses between the capital and the financial capital. Zymar runs this route on dedicated, GPS-tracked vehicles with door-to-door delivery at both ends.",
     tips: [
       "Start loading early so the truck clears Delhi's ring roads before peak traffic.",
       "Mumbai-side society entry is smoother when your intimation is arranged a day before delivery.",
@@ -47,7 +47,7 @@ export const ROUTES: NationalRouteInfo[] = [
     km: 2120,
     time: "3–4 days",
     intro:
-      "Delhi to Bengaluru spans the length of the country, and it's a route professionals relocate on constantly. SHIFT8 manages the full corridor — packing, transit, and Bengaluru-side society coordination — with GPS tracking throughout.",
+      "Delhi to Bengaluru spans the length of the country, and it's a route professionals relocate on constantly. Zymar manages the full corridor — packing, transit, and Bengaluru-side society coordination — with GPS tracking throughout.",
     tips: [
       "Book 7–10 days ahead; long-haul slots fill quickly around month-end.",
       "Confirm your Bengaluru society's move-in window before the truck departs.",
@@ -82,7 +82,7 @@ export const ROUTES: NationalRouteInfo[] = [
     km: 1410,
     time: "1.5–2 days",
     intro:
-      "Delhi to Hyderabad carries tech professionals, families and office equipment along one of India's fastest-growing corridors. SHIFT8 runs it on dedicated vehicles with clear milestones and Hyderabad-side handover coordination.",
+      "Delhi to Hyderabad carries tech professionals, families and office equipment along one of India's fastest-growing corridors. Zymar runs it on dedicated vehicles with clear milestones and Hyderabad-side handover coordination.",
     tips: [
       "Hyderabad tech-corridor addresses (HITEC City, Gachibowli) have strict move windows — share yours when booking.",
       "An overnight transit is typical, so daytime delivery is usually achievable.",
@@ -117,7 +117,7 @@ export const ROUTES: NationalRouteInfo[] = [
     km: 1430,
     time: "1.5–2 days",
     intro:
-      "Delhi to Pune connects the capital with one of India's biggest IT hubs. Whether it's a family relocating or an office shifting to Hinjewadi, SHIFT8 runs the route end-to-end with tracking and insurance options.",
+      "Delhi to Pune connects the capital with one of India's biggest IT hubs. Whether it's a family relocating or an office shifting to Hinjewadi, Zymar runs the route end-to-end with tracking and insurance options.",
     tips: [
       "Pune's Hinjewadi and Kharadi towers prefer intimation and lift-booking in advance.",
       "Schedule delivery for a morning window to avoid toll-corridor congestion.",
@@ -152,7 +152,7 @@ export const ROUTES: NationalRouteInfo[] = [
     km: 150,
     time: "1 day",
     intro:
-      "Mumbai to Pune is a short, high-frequency corridor connecting two of Maharashtra's biggest job markets. SHIFT8 moves flats and offices between the two cities, often within a single day.",
+      "Mumbai to Pune is a short, high-frequency corridor connecting two of Maharashtra's biggest job markets. Zymar moves flats and offices between the two cities, often within a single day.",
     tips: [
       "The expressway keeps transit to a few hours — same-day moves are the norm.",
       "Pack light, fast-dispatched loads move same-day; full houses are scheduled within 24–48 hours.",
@@ -186,7 +186,7 @@ export const ROUTES: NationalRouteInfo[] = [
     km: 525,
     time: "1 day",
     intro:
-      "Mumbai to Ahmedabad is a steady corridor for business and family relocations along the western highway. SHIFT8 runs it door-to-door with same-week scheduling.",
+      "Mumbai to Ahmedabad is a steady corridor for business and family relocations along the western highway. Zymar runs it door-to-door with same-week scheduling.",
     tips: [
       "An early loading start gets you past Surat before the afternoon truck swell.",
       "Ahmedabad's SG Highway towers handle society passes easily when intimation is sent ahead.",
@@ -221,7 +221,7 @@ export const ROUTES: NationalRouteInfo[] = [
     km: 570,
     time: "1 day",
     intro:
-      "Bengaluru to Hyderabad is one of South India's busiest tech corridors. SHIFT8 arranges smooth moves between the two cities with same-week scheduling and GPS-tracked transit.",
+      "Bengaluru to Hyderabad is one of South India's busiest tech corridors. Zymar arranges smooth moves between the two cities with same-week scheduling and GPS-tracked transit.",
     tips: [
       "Morning loading avoids Bengaluru's peak outflow traffic.",
       "An overnight buffer makes delivery windows flexible on the ~570 km run.",
@@ -255,7 +255,7 @@ export const ROUTES: NationalRouteInfo[] = [
     km: 350,
     time: "1 day",
     intro:
-      "Bengaluru to Chennai keeps up a steady flow of family and professional moves along the NH corridor. SHIFT8 runs this route with efficient single-day scheduling.",
+      "Bengaluru to Chennai keeps up a steady flow of family and professional moves along the NH corridor. Zymar runs this route with efficient single-day scheduling.",
     tips: [
       "Loading early keeps the truck ahead of both cities' peak traffic.",
       "Chennai's coastal humidity is handled with moisture-safe packing.",
@@ -289,7 +289,7 @@ export const ROUTES: NationalRouteInfo[] = [
     km: 840,
     time: "1–1.5 days",
     intro:
-      "Pune to Bengaluru is a favourite for IT professionals moving between the two tech hubs. SHIFT8 arranges dedicated-vehicle moves with tracking and coordination at both ends.",
+      "Pune to Bengaluru is a favourite for IT professionals moving between the two tech hubs. Zymar arranges dedicated-vehicle moves with tracking and coordination at both ends.",
     tips: [
       "Book 5–7 days ahead for month-end dates.",
       "Morning departure keeps the run smooth through Karnataka's highways.",
@@ -324,7 +324,7 @@ export const ROUTES: NationalRouteInfo[] = [
     km: 280,
     time: "1 day",
     intro:
-      "Delhi to Jaipur is a routine, single-day corridor for families moving between the capital and the Pink City. SHIFT8 runs it fast, with door-to-door delivery.",
+      "Delhi to Jaipur is a routine, single-day corridor for families moving between the capital and the Pink City. Zymar runs it fast, with door-to-door delivery.",
     tips: [
       "Same-day loading and delivery is standard on this route.",
       "Walled-city Jaipur addresses may need hand-carry planning for narrow lanes.",
@@ -358,7 +358,7 @@ export const ROUTES: NationalRouteInfo[] = [
     km: 245,
     time: "1 day",
     intro:
-      "Delhi to Chandigarh is a fast, frequent corridor serving the tricity's families, government staff and professionals. SHIFT8 delivers door-to-door on the same day.",
+      "Delhi to Chandigarh is a fast, frequent corridor serving the tricity's families, government staff and professionals. Zymar delivers door-to-door on the same day.",
     tips: [
       "The route stays quick — most loads deliver same-day.",
       "Tricity moves across Chandigarh, Mohali and Panchkula are all covered.",
@@ -392,7 +392,7 @@ export const ROUTES: NationalRouteInfo[] = [
     km: 1530,
     time: "2–3 days",
     intro:
-      "Delhi to Kolkata joins two of India's biggest cities across a long eastward haul. SHIFT8 runs this route on dedicated vehicles with staged milestones and Kolkata-side coordination.",
+      "Delhi to Kolkata joins two of India's biggest cities across a long eastward haul. Zymar runs this route on dedicated vehicles with staged milestones and Kolkata-side coordination.",
     tips: [
       "Budget 2–3 days of transit with driver rest stops accounted for.",
       "Kolkata's narrow inner-city lanes may need hand-carry planning.",
@@ -422,7 +422,7 @@ export const ROUTES: NationalRouteInfo[] = [
   },
 ];
 
-// Haridwar-origin routes — SHIFT8's flagship dispatch corridor.
+// Haridwar-origin routes — Zymar's flagship dispatch corridor.
 export const DESTINATIONS: DestinationInfo[] = [
   {
     slug: "delhi",

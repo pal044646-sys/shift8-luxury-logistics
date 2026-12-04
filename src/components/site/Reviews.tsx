@@ -30,7 +30,7 @@ const reviews = [
   {
     name: "Neha Gupta",
     city: "Jaipur",
-    text: "Shift ki raat ko bhi staff ne baat ki aur delivery time pe hui. Thank you SHIFT8!",
+    text: "Shift ki raat ko bhi staff ne baat ki aur delivery time pe hui. Thank you Zymar!",
   },
   {
     name: "Karan Mehta",
@@ -76,7 +76,7 @@ export function Reviews() {
   };
 
   return (
-    <section id="reviews" className="py-24 sm:py-32">
+    <section id="reviews" className="scroll-mt-28 py-24 sm:py-32">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-6 sm:gap-8 mb-10">
           <div className="max-w-2xl">
@@ -91,7 +91,7 @@ export function Reviews() {
               Rated 5 Stars Across India
             </h2>
             <p className="mt-5 text-foreground/75 text-base sm:text-lg leading-relaxed">
-              What our customers say after shifting with SHIFT8.
+              What our customers say after shifting with Zymar.
             </p>
           </div>
           <div className="hidden sm:flex gap-2 shrink-0">

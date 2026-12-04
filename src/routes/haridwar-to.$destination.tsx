@@ -15,7 +15,7 @@ export const Route = createFileRoute("/haridwar-to/$destination")({
   },
   head: () => ({
     meta: [
-      { title: "Moved — SHIFT8 Movers & Packers" },
+      { title: "Moved — Zymar Movers & Packers" },
       { name: "robots", content: "noindex, follow" },
     ],
   }),

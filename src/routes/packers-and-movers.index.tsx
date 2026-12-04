@@ -10,9 +10,9 @@ import { Phone, MapPin, ArrowRight } from "lucide-react";
 export const Route = createFileRoute("/packers-and-movers/")({
   head: () => {
     const url = `${SITE.domain}/packers-and-movers`;
-    const title = "Packers and Movers in Indian Cities | SHIFT8";
+    const title = "Packers and Movers in Indian Cities | Zymar";
     const description =
-      "SHIFT8 provides professional packers and movers services across India — Delhi, Mumbai, Pune, Bengaluru, Hyderabad, Chennai, Kolkata and more. Get a free moving quote.";
+      "Zymar provides professional packers and movers services across India — Delhi, Mumbai, Pune, Bengaluru, Hyderabad, Chennai, Kolkata and more. Get a free moving quote.";
     return {
       meta: [
         { title },
@@ -77,7 +77,7 @@ function CitiesIndex() {
             Packers &amp; Movers in Indian Cities
           </h1>
           <p className="text-lg text-foreground/80 leading-relaxed mb-8 max-w-3xl">
-            SHIFT8 coordinates pan-India moves from our Haridwar hub — serving metro cities like
+            Zymar coordinates pan-India moves from our Haridwar hub — serving metro cities like
             Delhi, Mumbai, Pune, Bengaluru, Hyderabad, Chennai and Kolkata, plus our home region
             across Uttarakhand.
           </p>
@@ -124,7 +124,7 @@ function CitiesIndex() {
             Our Home Region: Uttarakhand
           </h2>
           <p className="text-foreground/70 mb-6 max-w-3xl">
-            Based in Haridwar, SHIFT8 provides doorstep moving across Uttarakhand — Haridwar,
+            Based in Haridwar, Zymar provides doorstep moving across Uttarakhand — Haridwar,
             Roorkee, Rishikesh, Dehradun and surrounding towns.
           </p>
           <div className="flex flex-wrap gap-3">

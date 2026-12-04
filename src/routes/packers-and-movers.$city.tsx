@@ -23,13 +23,13 @@ export const Route = createFileRoute("/packers-and-movers/$city")({
   head: ({ params, loaderData }) => {
     if (!loaderData) {
       return {
-        meta: [{ title: "City not found — SHIFT8" }, { name: "robots", content: "noindex" }],
+        meta: [{ title: "City not found — Zymar" }, { name: "robots", content: "noindex" }],
       };
     }
     const c = loaderData.city;
     const url = `${SITE.domain}/packers-and-movers/${params.city}`;
-    const title = `Packers and Movers in ${c.name} | SHIFT8`;
-    const description = `Packers and movers in ${c.name}, ${c.state} — house shifting, office relocation, intercity and vehicle transport with GPS-tracked vehicles and written quotes from SHIFT8.`;
+    const title = `Packers and Movers in ${c.name} | Zymar`;
+    const description = `Packers and movers in ${c.name}, ${c.state} — house shifting, office relocation, intercity and vehicle transport with GPS-tracked vehicles and written quotes from Zymar.`;
     return {
       meta: [
         { title },
@@ -104,7 +104,7 @@ function CityPage() {
             Packers and Movers in {city.name}
           </h1>
           <p className="text-lg text-foreground/80 leading-relaxed mb-8 max-w-3xl">
-            {city.intro} SHIFT8 coordinates moves to, from and within {city.name} end to end —
+            {city.intro} Zymar coordinates moves to, from and within {city.name} end to end —
             packing, loading, GPS-tracked transit and unloading — with transparent pricing and no
             hidden charges.
           </p>
@@ -183,7 +183,7 @@ function CityPage() {
               Areas We Cover in {city.name}
             </h2>
             <p className="text-foreground/70 mb-5">
-              SHIFT8 crews reach every part of {city.name} — including {city.areas.join(", ")}.
+              Zymar crews reach every part of {city.name} — including {city.areas.join(", ")}.
               Doorstep pickup, doorstep delivery.
             </p>
           </div>
@@ -244,7 +244,7 @@ function CityPage() {
       <section className="py-16">
         <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
           <h2 className="font-display text-3xl sm:text-4xl text-foreground font-bold mb-4">
-            Why Choose SHIFT8 for {city.name}
+            Why Choose Zymar for {city.name}
           </h2>
           <ul className="space-y-3 text-foreground/80">
             <li className="flex gap-3">

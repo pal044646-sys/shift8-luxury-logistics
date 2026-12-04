@@ -1,6 +1,6 @@
 import type { CityInfo } from "./types";
 
-// SHIFT8 home territory — Uttarakhand cities served directly from Haridwar HQ.
+// Zymar home territory — Uttarakhand cities served directly from Haridwar HQ.
 
 export const UK_CITIES: CityInfo[] = [
   {
@@ -10,7 +10,7 @@ export const UK_CITIES: CityInfo[] = [
     state: "Uttarakhand",
     isNational: false,
     intro:
-      "Haridwar is our home base — the SHIFT8 crew knows every colony, gali, and highway exit from Har Ki Pauri to Bahadrabad.",
+      "Haridwar is our home base — the Zymar crew knows every colony, gali, and highway exit from Har Ki Pauri to Bahadrabad.",
     areas: [
       "Jwalapur",
       "Bhupatwala",
@@ -29,7 +29,7 @@ export const UK_CITIES: CityInfo[] = [
     routes: [],
     faqs: [
       {
-        q: "Why is SHIFT8 strongest in Haridwar?",
+        q: "Why is Zymar strongest in Haridwar?",
         a: "Haridwar is our headquarters — crews, vehicles and packing materials are based here, so local moves get the most experienced teams and the fastest turnaround in all of Uttarakhand.",
       },
       {
@@ -177,7 +177,7 @@ export const UK_CITIES: CityInfo[] = [
     region: "Uttarakhand",
     state: "Uttarakhand",
     isNational: false,
-    intro: "Kumaon's gateway city — Haldwani homes and shops move with SHIFT8 to any Indian metro.",
+    intro: "Kumaon's gateway city — Haldwani homes and shops move with Zymar to any Indian metro.",
     areas: ["Kathgodam", "Kaladhungi Road", "Rampur Road", "Nainital Road"],
     notes: [
       "Kathgodam's railhead makes Haldwani a natural staging point for long-distance moves.",
@@ -229,7 +229,7 @@ export const UK_CITIES: CityInfo[] = [
     state: "Uttarakhand",
     isNational: false,
     intro:
-      "Hill-station moves demand experienced drivers and compact carriers — exactly what SHIFT8 sends to Mussoorie.",
+      "Hill-station moves demand experienced drivers and compact carriers — exactly what Zymar sends to Mussoorie.",
     areas: ["Landour", "Library Bazaar", "Kempty", "Barlowganj"],
     notes: [
       "Serpentine hill roads require compact vehicles and veteran hill drivers.",

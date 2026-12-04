@@ -1,13 +1,13 @@
 {
-  "name": "SHIFT8 Movers & Packers",
-  "short_name": "SHIFT8",
+  "name": "Zymar Movers & Packers",
+  "short_name": "Zymar",
   "description": "India's premium movers & packers — house shifting, office relocation and intercity moving across India. Book, track & get instant support.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#EEEAE0",
-  "theme_color": "#EEEAE0",
+  "background_color": "#F7F5FC",
+  "theme_color": "#F7F5FC",
   "categories": ["business", "travel", "utilities"],
   "icons": [
     {

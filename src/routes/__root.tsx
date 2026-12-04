@@ -75,17 +75,17 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "SHIFT8 Movers & Packers" },
+      { title: "Zymar Movers & Packers" },
       {
         name: "description",
         content:
           "India's premium movers & packers. House shifting, office relocation, car & bike transport across India — GPS-tracked, transparent pricing.",
       },
-      { name: "theme-color", content: "#EEEAE0" },
+      { name: "theme-color", content: "#F7F5FC" },
       { property: "og:type", content: "website" },
-      { property: "og:site_name", content: "SHIFT8 Movers & Packers" },
-      { property: "og:title", content: "SHIFT8 Movers & Packers" },
-      { name: "twitter:title", content: "SHIFT8 Movers & Packers" },
+      { property: "og:site_name", content: "Zymar Movers & Packers" },
+      { property: "og:title", content: "Zymar Movers & Packers" },
+      { name: "twitter:title", content: "Zymar Movers & Packers" },
       {
         property: "og:description",
         content:

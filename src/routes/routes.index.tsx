@@ -10,7 +10,7 @@ import { Phone, Route as RouteIcon, MapPin, ArrowRight, Clock } from "lucide-rea
 export const Route = createFileRoute("/routes/")({
   head: () => {
     const url = `${SITE.domain}/routes`;
-    const title = "Intercity Packers and Movers Routes in India | SHIFT8";
+    const title = "Intercity Packers and Movers Routes in India | Zymar";
     const description =
       "Compare intercity moving routes across India — Delhi, Mumbai, Pune, Bengaluru, Hyderabad, Chennai, Kolkata and more. Dedicated GPS-tracked vehicles, door-to-door delivery.";
     return {

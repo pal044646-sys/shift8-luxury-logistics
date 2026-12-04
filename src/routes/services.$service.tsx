@@ -16,12 +16,12 @@ export const Route = createFileRoute("/services/$service")({
   head: ({ params, loaderData }) => {
     if (!loaderData) {
       return {
-        meta: [{ title: "Service not found — SHIFT8" }, { name: "robots", content: "noindex" }],
+        meta: [{ title: "Service not found — Zymar" }, { name: "robots", content: "noindex" }],
       };
     }
     const s = loaderData.svc;
     const url = `${SITE.domain}/services/${params.service}`;
-    const title = `${s.h1} | SHIFT8`;
+    const title = `${s.h1} | Zymar`;
     const description = `${s.short} Doorstep pickup and delivery across India. Free written quote, GPS tracking, transparent pricing.`;
     return {
       meta: [

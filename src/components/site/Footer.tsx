@@ -1,6 +1,6 @@
 import { Phone, Mail, Globe, MapPin, Instagram, Facebook } from "lucide-react";
 import { Link } from "@tanstack/react-router";
-import { SERVICES } from "@/data/seo";
+import { SERVICES, SITE } from "@/data/seo";
 
 const socials = [
   {
@@ -31,11 +31,11 @@ export function Footer() {
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-10">
           <div>
             <img
-              src="/logo.jpg"
-              alt="SHIFT8 Movers and Packers"
-              width={1280}
-              height={441}
-              className="h-14 sm:h-16 w-auto mb-4"
+              src="/zymar-logo.png"
+              alt="Zymar Movers and Packers"
+              width={510}
+              height={150}
+              className="mb-4 h-10 w-auto max-w-full sm:h-12"
             />
             <p className="text-sm text-foreground/65 leading-relaxed">
               India&apos;s premium movers &amp; packers. Moving India, one shift at a time.
@@ -50,10 +50,10 @@ export function Footer() {
                 <Phone size={14} className="text-red" /> +91 8439973125
               </li>
               <li className="flex items-center gap-2">
-                <Mail size={14} className="text-red" /> info@shift8.in
+                <Mail size={14} className="text-red" /> <a className="hover:text-red hover:underline" href={`mailto:${SITE.email}`}>Email Zymar</a>
               </li>
               <li className="flex items-center gap-2">
-                <Globe size={14} className="text-red" /> www.shift8.in
+                <Globe size={14} className="text-red" /> <a className="hover:text-red hover:underline" href={SITE.domain}>Visit Zymar</a>
               </li>
               <li className="flex items-center gap-2">
                 <MapPin size={14} className="text-red" /> Haridwar, Uttarakhand
@@ -127,7 +127,7 @@ export function Footer() {
                   href={s.href}
                   target="_blank"
                   rel="noreferrer"
-                  aria-label={`SHIFT8 on ${s.label}`}
+                  aria-label={`Zymar on ${s.label}`}
                   className="inline-flex items-center gap-2 rounded-lg bg-card hairline-border px-4 py-2 text-sm text-foreground/85 hover:text-red hover:border-foreground/25 transition-colors"
                 >
                   {s.icon}
@@ -139,7 +139,7 @@ export function Footer() {
         </div>
 
         <div className="mt-6 pt-6 border-t border-border flex flex-col sm:flex-row justify-between gap-3 text-xs text-foreground/55">
-          <p>© {new Date().getFullYear()} SHIFT8 Movers &amp; Packers. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} Zymar Movers &amp; Packers. All rights reserved.</p>
           <p className="font-medium text-foreground/70">
             &ldquo;Moving India, One Shift at a Time.&rdquo;
           </p>

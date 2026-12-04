@@ -6,7 +6,7 @@ export function localBusinessJsonLd() {
     "@type": "MovingCompany",
     "@id": `${SITE.domain}/#business`,
     name: SITE.name,
-    alternateName: "SHIFT8 Packers and Movers Across India",
+    alternateName: "Zymar Packers and Movers Across India",
     url: SITE.domain,
     telephone: SITE.phone,
     email: SITE.email,

@@ -1,6 +1,6 @@
 import type { CityInfo } from "./types";
 
-// Major metro city relocation pages. SHIFT8 is Haridwar-headquartered and
+// Major metro city relocation pages. Zymar is Haridwar-headquartered and
 // coordinates moves involving these cities end-to-end (either direction).
 
 export const METRO_CITIES: CityInfo[] = [
@@ -11,7 +11,7 @@ export const METRO_CITIES: CityInfo[] = [
     state: "Delhi",
     isNational: true,
     intro:
-      "Delhi is where most of India's relocations begin or end. From high-rise apartments in Dwarka and Rohini to gated societies across South Delhi, SHIFT8 arranges house shifting, office moves and intercity relocations involving the national capital — coordinated end-to-end from our Haridwar hub.",
+      "Delhi is where most of India's relocations begin or end. From high-rise apartments in Dwarka and Rohini to gated societies across South Delhi, Zymar arranges house shifting, office moves and intercity relocations involving the national capital — coordinated end-to-end from our Haridwar hub.",
     areas: [
       "Dwarka",
       "Rohini",
@@ -41,8 +41,8 @@ export const METRO_CITIES: CityInfo[] = [
     ],
     faqs: [
       {
-        q: "Do you arrange moves involving Delhi even though SHIFT8 is based in Haridwar?",
-        a: "Yes. SHIFT8 coordinates relocations to, from and within Delhi through our Haridwar operations, with trained crews at both ends and a dedicated move manager assigned to your job.",
+        q: "Do you arrange moves involving Delhi even though Zymar is based in Haridwar?",
+        a: "Yes. Zymar coordinates relocations to, from and within Delhi through our Haridwar operations, with trained crews at both ends and a dedicated move manager assigned to your job.",
       },
       {
         q: "What do Delhi societies usually ask for when you move?",
@@ -61,7 +61,7 @@ export const METRO_CITIES: CityInfo[] = [
     state: "Uttar Pradesh",
     isNational: true,
     intro:
-      "Noida's high-rise towers and tech corridors keep a steady stream of flat-to-flat and city-to-city moves. SHIFT8 arranges packers and movers in Noida for apartments, offices and families relocating anywhere in India.",
+      "Noida's high-rise towers and tech corridors keep a steady stream of flat-to-flat and city-to-city moves. Zymar arranges packers and movers in Noida for apartments, offices and families relocating anywhere in India.",
     areas: [
       "Sector 18",
       "Sector 62",
@@ -101,7 +101,7 @@ export const METRO_CITIES: CityInfo[] = [
     state: "Haryana",
     isNational: true,
     intro:
-      "From DLF Phases to Golf Course Road's signature towers, Gurugram runs on smooth relocations for homes and its booming corporate sector. SHIFT8 arranges packers and movers in Gurugram for both.",
+      "From DLF Phases to Golf Course Road's signature towers, Gurugram runs on smooth relocations for homes and its booming corporate sector. Zymar arranges packers and movers in Gurugram for both.",
     areas: [
       "DLF Phases",
       "Golf Course Road",
@@ -141,7 +141,7 @@ export const METRO_CITIES: CityInfo[] = [
     state: "Maharashtra",
     isNational: true,
     intro:
-      "Mumbai moves are a city of dense streets, society rules and well-timed logistics. SHIFT8 arranges packers and movers in Mumbai — apartments, offices and full-house shifts, including long-haul moves to and from the city.",
+      "Mumbai moves are a city of dense streets, society rules and well-timed logistics. Zymar arranges packers and movers in Mumbai — apartments, offices and full-house shifts, including long-haul moves to and from the city.",
     areas: [
       "Andheri",
       "Bandra",
@@ -182,7 +182,7 @@ export const METRO_CITIES: CityInfo[] = [
     state: "Maharashtra",
     isNational: true,
     intro:
-      "Pune's IT corridors — Hinjewadi, Kharadi and Magarpatta — are behind some of the city's most time-sensitive relocations. SHIFT8 arranges packers and movers in Pune for homes, flats and offices.",
+      "Pune's IT corridors — Hinjewadi, Kharadi and Magarpatta — are behind some of the city's most time-sensitive relocations. Zymar arranges packers and movers in Pune for homes, flats and offices.",
     areas: [
       "Hinjewadi",
       "Kharadi",
@@ -222,7 +222,7 @@ export const METRO_CITIES: CityInfo[] = [
     state: "Karnataka",
     isNational: true,
     intro:
-      "From Whitefield to Electronic City, Bengaluru's IT corridors keep a constant churn of flat and office moves. SHIFT8 arranges packers and movers in Bengaluru with an eye on the city's famous traffic and strict society rules.",
+      "From Whitefield to Electronic City, Bengaluru's IT corridors keep a constant churn of flat and office moves. Zymar arranges packers and movers in Bengaluru with an eye on the city's famous traffic and strict society rules.",
     areas: [
       "Whitefield",
       "Electronic City",
@@ -268,7 +268,7 @@ export const METRO_CITIES: CityInfo[] = [
     state: "Telangana",
     isNational: true,
     intro:
-      "Hyderabad's HITEC City and Gachibowli belt keeps tech employees and families moving through its gated communities. SHIFT8 arranges packers and movers in Hyderabad for flats, villas and offices.",
+      "Hyderabad's HITEC City and Gachibowli belt keeps tech employees and families moving through its gated communities. Zymar arranges packers and movers in Hyderabad for flats, villas and offices.",
     areas: [
       "Gachibowli",
       "Madhapur",
@@ -307,7 +307,7 @@ export const METRO_CITIES: CityInfo[] = [
     state: "Tamil Nadu",
     isNational: true,
     intro:
-      "From T Nagar to OMR's tech stretch, Chennai moves blend dense city logistics with coastal climate care. SHIFT8 arranges packers and movers in Chennai for homes and offices, near or far.",
+      "From T Nagar to OMR's tech stretch, Chennai moves blend dense city logistics with coastal climate care. Zymar arranges packers and movers in Chennai for homes and offices, near or far.",
     areas: ["T Nagar", "Adyar", "Anna Nagar", "Velachery", "OMR", "Porur", "ECR", "Mylapore"],
     notes: [
       "Chennai's humid coastal climate needs moisture-safe packing; electronic items are wrapped and sealed against humidity during transit.",
@@ -337,7 +337,7 @@ export const METRO_CITIES: CityInfo[] = [
     state: "West Bengal",
     isNational: true,
     intro:
-      "Kolkata's mix of planned townships like Salt Lake and New Town with narrow central-city lanes needs flexible moving crews. SHIFT8 arranges packers and movers in Kolkata for both.",
+      "Kolkata's mix of planned townships like Salt Lake and New Town with narrow central-city lanes needs flexible moving crews. Zymar arranges packers and movers in Kolkata for both.",
     areas: [
       "Salt Lake",
       "New Town",

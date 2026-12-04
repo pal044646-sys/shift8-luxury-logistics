@@ -10,9 +10,9 @@ import { Phone, ArrowRight } from "lucide-react";
 export const Route = createFileRoute("/services/")({
   head: () => {
     const url = `${SITE.domain}/services`;
-    const title = "Packers and Movers Services in India | SHIFT8";
+    const title = "Packers and Movers Services in India | Zymar";
     const description =
-      "Explore SHIFT8's moving services in India — house shifting, office relocation, intercity moving, car & bike transport, packing, storage and loading services.";
+      "Explore Zymar's moving services in India — house shifting, office relocation, intercity moving, car & bike transport, packing, storage and loading services.";
     return {
       meta: [
         { title },
@@ -74,7 +74,7 @@ function ServicesIndex() {
             Packers &amp; Movers Services in India
           </h1>
           <p className="text-lg text-foreground/80 leading-relaxed mb-8 max-w-3xl">
-            SHIFT8 offers complete relocation services across India — from household shifting and
+            Zymar offers complete relocation services across India — from household shifting and
             office relocation to intercity moving, vehicle transport, packing, and secure storage.
           </p>
           <div className="flex flex-wrap gap-3">

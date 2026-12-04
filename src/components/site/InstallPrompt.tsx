@@ -30,7 +30,7 @@ export function InstallPrompt() {
           <Download size={20} className="text-white" />
         </div>
         <div className="flex-1 min-w-0">
-          <p className="font-display text-sm text-foreground font-semibold">Install SHIFT8 App</p>
+          <p className="font-display text-sm text-foreground font-semibold">Install Zymar App</p>
           <p className="text-xs text-foreground/70 mt-0.5">Track orders faster, get notifications & offers.</p>
           <div className="flex gap-2 mt-3">
             <button

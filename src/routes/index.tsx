@@ -12,9 +12,9 @@ import { localBusinessJsonLd, websiteJsonLd } from "@/lib/jsonld";
 
 export const Route = createFileRoute("/")({
   head: () => {
-    const title = "Packers and Movers Across India | SHIFT8 Movers & Packers";
+    const title = "Packers and Movers Across India | Zymar Movers & Packers";
     const description =
-      "SHIFT8 — Packers and Movers Across India. Safe, affordable and reliable house shifting, office relocation, packing, loading, car and bike transportation services across India. Head office: Haridwar.";
+      "Zymar — Packers and Movers Across India. Safe, affordable and reliable house shifting, office relocation, packing, loading, car and bike transportation services across India. Head office: Haridwar.";
     return {
       meta: [
         { title },
@@ -45,7 +45,7 @@ export const Route = createFileRoute("/")({
 function Index() {
   return (
     <main className="relative">
-      <Navbar />
+      <Navbar home />
       <Hero />
       <Gallery />
       <Services />

@@ -7,8 +7,8 @@ import { Lock } from "lucide-react";
 export const Route = createFileRoute("/auth")({
   head: () => ({
     meta: [
-      { title: "Admin Login — SHIFT8" },
-      { name: "description", content: "SHIFT8 admin sign in." },
+      { title: "Admin Login — Zymar" },
+      { name: "description", content: "Zymar admin sign in." },
       { name: "robots", content: "noindex,nofollow" },
     ],
   }),

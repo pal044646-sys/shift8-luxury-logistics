@@ -2,7 +2,7 @@ import { Phone } from "lucide-react";
 
 export function CTASection() {
   return (
-    <section id="contact" className="py-24 sm:py-32">
+    <section id="contact" className="scroll-mt-28 py-24 sm:py-32">
       <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
         <div
           className="rounded-2xl p-10 sm:p-16 text-center relative overflow-hidden bg-ink text-ivory"

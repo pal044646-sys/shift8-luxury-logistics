@@ -20,7 +20,7 @@ export function Services() {
         <SectionTitle
           eyebrow="Our Services"
           title={<>Moving India, One Shift at a Time</>}
-          subtitle="From a single apartment to a multi-floor office, SHIFT8 delivers premium relocation across every major Indian city."
+          subtitle="From a single apartment to a multi-floor office, Zymar delivers premium relocation across every major Indian city."
         />
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">

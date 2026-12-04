@@ -14,13 +14,13 @@ export const Route = createFileRoute("/blog/$slug")({
   },
   head: ({ params, loaderData }) => {
     if (!loaderData) {
-      return { meta: [{ title: "Post not found — SHIFT8" }, { name: "robots", content: "noindex" }] };
+      return { meta: [{ title: "Post not found — Zymar" }, { name: "robots", content: "noindex" }] };
     }
     const p = loaderData.post;
     const url = `${SITE.domain}/blog/${params.slug}`;
     return {
       meta: [
-        { title: `${p.title} — SHIFT8` },
+        { title: `${p.title} — Zymar` },
         { name: "description", content: p.description },
         { property: "og:title", content: p.title },
         { property: "og:description", content: p.description },

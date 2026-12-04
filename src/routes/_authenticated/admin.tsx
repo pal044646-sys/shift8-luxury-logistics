@@ -10,7 +10,7 @@ import { supabase } from "@/integrations/supabase/client";
 import { LogOut, Plus, Trash2, RefreshCw, Package, Mail, Star, ShieldCheck } from "lucide-react";
 
 export const Route = createFileRoute("/_authenticated/admin")({
-  head: () => ({ meta: [{ title: "Admin Dashboard — SHIFT8" }, { name: "robots", content: "noindex" }] }),
+  head: () => ({ meta: [{ title: "Admin Dashboard — Zymar" }, { name: "robots", content: "noindex" }] }),
   component: AdminPage,
 });
 
@@ -93,7 +93,7 @@ function AdminPage() {
   return (
     <div className="min-h-screen">
       <header className="border-b border-border px-4 sm:px-6 py-4 flex items-center justify-between">
-        <h1 className="font-display text-2xl text-foreground">SHIFT8 Admin</h1>
+        <h1 className="font-display text-2xl text-foreground">Zymar Admin</h1>
         <div className="flex items-center gap-2">
           <button onClick={refresh} disabled={refreshing} className="card-surface rounded-lg px-3 py-2 text-sm text-red hover:bg-red/10 flex items-center gap-1.5">
             <RefreshCw size={14} className={refreshing ? "animate-spin" : ""} /> Refresh

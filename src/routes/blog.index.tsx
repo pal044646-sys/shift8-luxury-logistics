@@ -8,9 +8,9 @@ import { Calendar, Clock, ArrowRight } from "lucide-react";
 export const Route = createFileRoute("/blog/")({
   head: () => {
     const url = `${SITE.domain}/blog`;
-    const title = "SHIFT8 Blog — Moving Tips, Checklists & Relocation Guides";
+    const title = "Zymar Blog — Moving Tips, Checklists & Relocation Guides";
     const description =
-      "Practical moving advice from SHIFT8 movers and packers — India-wide pricing guides, packing checklists, and intercity route insights.";
+      "Practical moving advice from Zymar movers and packers — India-wide pricing guides, packing checklists, and intercity route insights.";
     return {
       meta: [
         { title },
@@ -33,7 +33,7 @@ function BlogIndex() {
       <section className="pt-28 sm:pt-36 pb-16">
         <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
           <SectionTitle
-            eyebrow="SHIFT8 Journal"
+            eyebrow="Zymar Journal"
             title={<>Moving Tips &amp; Relocation Guides</>}
             subtitle="Honest, useful advice from crews that move families across India."
           />

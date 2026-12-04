@@ -19,10 +19,10 @@ const steps = [
 
 export function HowItWorks() {
   return (
-    <section className="relative py-24 sm:py-32 border-y border-border bg-offwhite/70 overflow-hidden">
+    <section id="about" className="scroll-mt-28 relative py-24 sm:py-32 border-y border-border bg-offwhite/70 overflow-hidden">
       <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionTitle
-          eyebrow="The SHIFT8 Journey"
+          eyebrow="The Zymar Journey"
           title={<>Your Move, Step By Step</>}
           subtitle="A precision-engineered 6-stage process — simple, transparent, reliable."
         />

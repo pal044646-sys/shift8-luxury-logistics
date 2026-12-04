@@ -18,8 +18,8 @@ export { ROUTES, DESTINATIONS };
 export const CITIES: CityInfo[] = [...METRO_CITIES, ...REGIONAL_CITIES, ...UK_CITIES];
 
 export const SITE = {
-  name: "SHIFT8 Movers & Packers",
-  brand: "SHIFT8",
+  name: "Zymar Movers & Packers",
+  brand: "Zymar",
   tagline: "आपका सामान हमारी ज़िम्मेदारी",
   domain: "https://shift8.in",
   phone: "+91 8439973125",
@@ -514,7 +514,7 @@ export const NAV_SERVICES = SERVICES.slice(0, 6);
 export const HOME_FAQS: FAQ[] = [
   {
     q: "Which are the best packers and movers in India?",
-    a: "SHIFT8 is a fast-growing national mover and packer, offering transparent pricing, GPS-tracked vehicles, trained crews, and end-to-end house and office relocation across India from our Haridwar hub.",
+    a: "Zymar is a fast-growing national mover and packer, offering transparent pricing, GPS-tracked vehicles, trained crews, and end-to-end house and office relocation across India from our Haridwar hub.",
   },
   {
     q: "How much do packers and movers cost in India?",
@@ -550,7 +550,7 @@ export const HOME_FAQS: FAQ[] = [
   },
   {
     q: "Can I track my shipment?",
-    a: "Yes. All SHIFT8 vehicles are GPS-enabled. You get a live tracking link and status updates from loading to delivery.",
+    a: "Yes. All Zymar vehicles are GPS-enabled. You get a live tracking link and status updates from loading to delivery.",
   },
   {
     q: "Do you offer storage / warehousing?",
@@ -558,7 +558,7 @@ export const HOME_FAQS: FAQ[] = [
   },
   {
     q: "Are your movers verified and trained?",
-    a: "Every SHIFT8 crew member is background-verified, uniformed, and trained on packing standards, furniture handling, and customer conduct.",
+    a: "Every Zymar crew member is background-verified, uniformed, and trained on packing standards, furniture handling, and customer conduct.",
   },
   {
     q: "Do you handle office and factory relocation?",
@@ -566,10 +566,10 @@ export const HOME_FAQS: FAQ[] = [
   },
   {
     q: "What if something is damaged during the move?",
-    a: "For insured moves, damages are settled through the transit insurance policy. For non-insured moves, SHIFT8 offers a fair-value compensation policy for goods damaged due to crew handling.",
+    a: "For insured moves, damages are settled through the transit insurance policy. For non-insured moves, Zymar offers a fair-value compensation policy for goods damaged due to crew handling.",
   },
   {
-    q: "How do I get a quote from SHIFT8?",
+    q: "How do I get a quote from Zymar?",
     a: "Call +91 8439973125, WhatsApp us, or use the Get Free Quote form. Our team responds within 15 minutes during business hours.",
   },
 ];
@@ -591,7 +591,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "5. Discuss insurance openly. Transit insurance should be optional, priced clearly and based on declared value — not bundled secretly into the quote.",
       "6. Read the terms before paying. Get an itemised quotation, an inventory list, a committed delivery window, and payment terms in writing.",
       "7. Watch for fake reviews and too-good-to-be-true ratings. A few dozen detailed reviews from varied cities and dates are better evidence than a 5.0 rating with ten reviews.",
-      "SHIFT8 answers all of these checks — call +91 8439973125 or WhatsApp us and test us before you move.",
+      "Zymar answers all of these checks — call +91 8439973125 or WhatsApp us and test us before you move.",
     ],
   },
   {
@@ -643,7 +643,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "Documents you'll need: the original RC, an NOC copy where required, and the driver's licence of the person handing over the keys. The transporter handles movement permits and fuel-drain formalities.",
       "Insurance-in-transit: while the transporter's third-party cover is mandatory, comprehensive insurance for your car's full declared value during transit is available on request and worth taking on long routes.",
       "At delivery, inspect before you sign. Check the photographs against the car, note any discrepancies on the handover sheet, and only then release the keys.",
-      "At SHIFT8, car transport is door-to-door with pre- and post-transit photos, GPS tracking and optional insurance — call +91 8439973125 for a quote.",
+      "At Zymar, car transport is door-to-door with pre- and post-transit photos, GPS tracking and optional insurance — call +91 8439973125 for a quote.",
     ],
   },
   {
@@ -674,10 +674,10 @@ export const BLOG_POSTS: BlogPost[] = [
       "If you're planning a move in Haridwar — whether within Jwalapur, from Bhupatwala to Roorkee, or all the way to Delhi — the difference between a smooth day and a stressful week is choosing the right packers and movers. This guide walks through everything a Haridwar resident should verify before booking.",
       "Start with pricing transparency. A trustworthy Haridwar mover will send an itemised, written quotation after a free survey — either on-site or over a video call. Beware of phone-only quotes: any company that commits to a final price without seeing your goods is either padding costs or planning to add charges on move day.",
       "Typical Haridwar move pricing (2026): a 1 BHK local shift starts around ₹3,500–₹6,000. A 2 BHK within Haridwar runs ₹6,000–₹10,000. Haridwar to Delhi for a 2 BHK is usually ₹12,000–₹22,000 depending on floor, load, and packing level.",
-      "Verify the company. Ask for GST number, physical office address in Haridwar, vehicle registration, and driver identification. SHIFT8 makes all of these available on request.",
+      "Verify the company. Ask for GST number, physical office address in Haridwar, vehicle registration, and driver identification. Zymar makes all of these available on request.",
       "Time your booking. For weekend or month-end moves, book 5–7 days in advance. For weekdays in the middle of the month, next-day booking is often possible. Monsoon months (July–August) can add a day to interstate transit, so factor in a buffer.",
       "Packing matters more than the truck. Ask what materials will be used: 5-ply corrugated cartons, bubble wrap, stretch film, and foam sheets are the minimum. For fragile items, insist on double-boxing.",
-      "Insurance is worth it for anything above 300 km. Transit insurance costs a small percentage of the declared value and covers accidents, theft, and handling damage. SHIFT8 offers transit insurance on request for every interstate move.",
+      "Insurance is worth it for anything above 300 km. Transit insurance costs a small percentage of the declared value and covers accidents, theft, and handling damage. Zymar offers transit insurance on request for every interstate move.",
       "Finally: get everything in writing. Quote, inventory list, expected delivery window, and payment terms. A reliable mover will happily put it all on paper.",
     ],
   },
@@ -712,7 +712,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "Timeline: for morning loading in Haridwar, most deliveries happen the same evening or by the following morning in Delhi.",
       "Route: NH-334 → NH-9 via Muzaffarnagar and Meerut. In monsoon or Kanwar Yatra season we route via Roorkee-Saharanpur for smoother transit.",
       "Delhi-side tips: check your society's move-in policy, service-lift booking, and drop-off timing. Many Delhi societies allow moves only between 9 AM and 6 PM, and some require prior written approval.",
-      "SHIFT8 handles both ends — Haridwar pickup and Delhi delivery — with the same crew where possible. Get a free quote today.",
+      "Zymar handles both ends — Haridwar pickup and Delhi delivery — with the same crew where possible. Get a free quote today.",
     ],
   },
   {
@@ -733,7 +733,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "7. Packing electronics ‘lightly’. TVs and monitors need to be in cartons with foam corner protection — a blanket wrap alone does not protect a screen.",
       "8. Not labelling cartons. Unlabelled boxes become 'the place everything is'. Label each carton with room and fragility, and mark an 'open first' box.",
       "9. Keeping valuables and documents in the truck. Cash, jewellery, chargers and documents travel with you — never with the goods.",
-      "You don't have to master all of this yourself — professional packing is exactly what SHIFT8 does. But if you're packing alone, avoid these nine and your move will be smoother.",
+      "You don't have to master all of this yourself — professional packing is exactly what Zymar does. But if you're packing alone, avoid these nine and your move will be smoother.",
     ],
   },
 ];

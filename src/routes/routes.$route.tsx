@@ -16,12 +16,12 @@ export const Route = createFileRoute("/routes/$route")({
   head: ({ params, loaderData }) => {
     if (!loaderData) {
       return {
-        meta: [{ title: "Route not found — SHIFT8" }, { name: "robots", content: "noindex" }],
+        meta: [{ title: "Route not found — Zymar" }, { name: "robots", content: "noindex" }],
       };
     }
     const r = loaderData.route;
     const url = `${SITE.domain}/routes/${params.route}`;
-    const title = `Packers and Movers from ${r.from} to ${r.to} | SHIFT8`;
+    const title = `Packers and Movers from ${r.from} to ${r.to} | Zymar`;
     const description = `${r.from} to ${r.to} packers and movers — ${r.km.toLocaleString("en-IN")} km, ${r.time}. Dedicated GPS-tracked vehicle, door-to-door delivery, transit insurance on request.`;
     return {
       meta: [

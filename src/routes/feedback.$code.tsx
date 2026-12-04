@@ -9,11 +9,11 @@ import { Star, CheckCircle2 } from "lucide-react";
 export const Route = createFileRoute("/feedback/$code")({
   head: () => ({
     meta: [
-      { title: "Rate Your Move — SHIFT8" },
+      { title: "Rate Your Move — Zymar" },
       { name: "robots", content: "noindex,nofollow" },
       { name: "description", content: "Tell us how we did — your feedback helps us improve." },
-      { property: "og:title", content: "Rate Your Move — SHIFT8" },
-      { property: "og:description", content: "Share your experience with SHIFT8 movers." },
+      { property: "og:title", content: "Rate Your Move — Zymar" },
+      { property: "og:description", content: "Share your experience with Zymar movers." },
       { name: "twitter:card", content: "summary" },
     ],
   }),
