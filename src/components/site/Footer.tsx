@@ -47,7 +47,8 @@ export function Footer() {
             </h4>
             <ul className="space-y-2 text-sm text-foreground/80">
               <li className="flex items-center gap-2">
-                <Phone size={14} className="text-red" /> +91 8439973125
+                <Phone size={14} className="text-red" aria-hidden="true" />
+                <a className="hover:text-red hover:underline" href={`tel:${SITE.phoneRaw}`}>Call Now</a>
               </li>
               <li className="flex items-center gap-2">
                 <Mail size={14} className="text-red" /> <a className="hover:text-red hover:underline" href={`mailto:${SITE.email}`}>Email Zymar</a>

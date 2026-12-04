@@ -24,7 +24,7 @@ export function InstallPrompt() {
   if (!visible || !deferred) return null;
 
   return (
-    <div className="fixed bottom-4 inset-x-4 sm:inset-x-auto sm:right-4 sm:max-w-sm z-50 card-surface rounded-2xl p-4 hairline-border shadow-2xl">
+    <div className="install-prompt fixed inset-x-4 sm:inset-x-auto sm:right-4 sm:max-w-sm z-50 card-surface rounded-2xl p-4 hairline-border shadow-2xl">
       <div className="flex items-start gap-3">
         <div className="w-10 h-10 rounded-lg flex items-center justify-center shrink-0 bg-red">
           <Download size={20} className="text-white" />

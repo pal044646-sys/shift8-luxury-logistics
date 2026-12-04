@@ -226,6 +226,83 @@
   border-width: .045em;
 }
 
+.hero-contact {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .5rem;
+  width: fit-content;
+  max-width: 100%;
+  margin-top: 1rem;
+  padding: .75rem;
+  border: 1px solid #f7faff;
+  border-radius: 1.25rem;
+  background: linear-gradient(145deg, #f9fbffcc, #c6d8ff75 52%, #b5adfa66);
+  box-shadow: inset 0 1px 0 #fff, 0 14px 28px -18px #3929a6a6;
+  backdrop-filter: blur(14px);
+}
+
+.contact-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .4em;
+  min-height: 2.75rem;
+  padding: .45rem .7rem;
+  border: 1px solid transparent;
+  border-radius: .8rem;
+  font-size: .875rem;
+  font-weight: 800;
+  line-height: 1.15;
+  text-align: center;
+}
+
+.contact-button svg { width: 1rem; height: 1rem; flex: none; }
+.contact-call {
+  color: #fff;
+  border-color: #8f9af4;
+  background: linear-gradient(165deg, #526bd9ed, #4334aee8 76%);
+  box-shadow: inset 0 1px 0 #eaf3ff80, 0 5px 12px #302b9929;
+}
+.contact-call:hover { background: linear-gradient(165deg, #435ac5, #38258f 76%); }
+.contact-whatsapp {
+  color: #281967;
+  border-color: #f2f7ff;
+  background: linear-gradient(145deg, #fbfdffdb, #c3d6ffb3);
+  box-shadow: inset 0 1px 0 #fff9;
+}
+.contact-whatsapp:hover { background: #e0eaff; }
+.contact-button:focus-visible,
+.hero-contact-number:focus-visible { outline: 2px solid #914df3; outline-offset: 2px; }
+.mobile-contact-bar { display: none; }
+.install-prompt { bottom: 1rem; }
+
+@media (width < 768px) {
+  html {
+    --mobile-contact-space: calc(3.875rem + env(safe-area-inset-bottom, 0px));
+    scroll-padding-bottom: calc(var(--mobile-contact-space) + .5rem);
+  }
+
+  body { padding-bottom: var(--mobile-contact-space); }
+
+  .mobile-contact-bar {
+    position: fixed;
+    z-index: 45;
+    inset: auto 0 0;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: .5rem;
+    padding: .5rem max(.75rem, env(safe-area-inset-right, 0px))
+      calc(.5625rem + env(safe-area-inset-bottom, 0px)) max(.75rem, env(safe-area-inset-left, 0px));
+    border-top: 1px solid #e2e6ff;
+    background: linear-gradient(110deg, #f7f3ffeb, #cbdcffeb 55%, #dfd2ffeb);
+    box-shadow: 0 -4px 20px #3929a624;
+    backdrop-filter: blur(14px);
+  }
+
+  .install-prompt { bottom: calc(var(--mobile-contact-space) + 1rem); }
+}
+
 .home-hero-tagline {
   margin: .6em 0 .75em;
   font: italic 650 clamp(1rem, 3vw, 1.8rem)/1.2 var(--font-sans);

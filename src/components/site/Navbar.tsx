@@ -98,7 +98,7 @@ export function Navbar({ home = false }: { home?: boolean }) {
                   : "glossy-button inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold text-white"
               }
             >
-              <Phone size={17} aria-hidden="true" /> {home ? "+91 84399 73125" : "24/7 Support"}
+              <Phone size={17} aria-hidden="true" /> Call Now
             </a>
             {home && (
               <Link to="/enquiry" className="glossy-button home-nav-quote">
@@ -143,7 +143,7 @@ export function Navbar({ home = false }: { home?: boolean }) {
             href="tel:+918439973125"
             className="mt-2 flex items-center justify-center gap-2 rounded-lg bg-primary px-4 py-3 font-semibold text-white"
           >
-            <Phone size={16} aria-hidden="true" /> 24/7 Support · 8439973125
+            <Phone size={16} aria-hidden="true" /> Call Now
           </a>
         </div>
       )}

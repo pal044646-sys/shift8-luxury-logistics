@@ -21,10 +21,10 @@ export function CTASection() {
           </p>
           <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center">
             <a
-              href="tel:8439973125"
+              href="tel:+918439973125"
               className="inline-flex items-center justify-center gap-2 rounded-lg bg-white px-8 py-4 font-bold text-ink text-lg hover:bg-ivory transition-colors"
             >
-              <Phone size={20} /> 8439973125
+              <Phone size={20} aria-hidden="true" /> Call Now
             </a>
           </div>
         </div>

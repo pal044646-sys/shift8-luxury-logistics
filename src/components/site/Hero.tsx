@@ -13,6 +13,7 @@ import {
   Zap,
 } from "lucide-react";
 import { Link } from "@tanstack/react-router";
+import { HeroContact } from "./ContactActions";
 
 const services = [
   { icon: Home, label: "House Shifting", slug: "house-shifting" },
@@ -67,6 +68,7 @@ export function Hero() {
               See Recent Moves
             </Link>
           </div>
+          <HeroContact />
           <Link to="/" hash="reviews" className="home-review-link">
             <div className="home-stars" aria-hidden="true">
               {[1, 2, 3, 4, 5].map((star) => (
