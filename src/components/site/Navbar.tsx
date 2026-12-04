@@ -51,7 +51,6 @@ export function Navbar({ home = false }: { home?: boolean }) {
               height={150}
               className={home ? "" : "h-9 w-auto max-w-full sm:h-11"}
             />
-            {home && <span>Transport &amp; Logistics</span>}
           </Link>
 
           <ul
