@@ -1,5 +1,6 @@
 import {
   ArrowRight,
+  Bike,
   Building2,
   Car,
   Crown,
@@ -7,19 +8,26 @@ import {
   Home,
   Images,
   MapPin,
+  Package,
+  Plane,
   Route,
   ShieldCheck,
   Star,
+  Truck,
   Zap,
 } from "lucide-react";
 import { Link } from "@tanstack/react-router";
 import { HeroContact } from "./ContactActions";
 
 const services = [
-  { icon: Home, label: "House Shifting", slug: "house-shifting" },
-  { icon: Building2, label: "Office Relocation", slug: "office-relocation" },
-  { icon: Car, label: "Car & Bike Transport", slug: "car-transportation" },
-  { icon: Route, label: "Intercity Moving", slug: "intercity-moving" },
+  { icons: [Truck], label: "Mini Truck", description: "Local shifting" },
+  { icons: [Package], label: "Send Parcel", description: "Pickup & delivery" },
+  { icons: [Home], label: "House Shifting", description: "Packers & movers" },
+  { icons: [Car, Bike], label: "Car & Bike Transport", description: "Safe & secure", isNew: true },
+  { icons: [Building2], label: "Office Relocation", description: "Move your workspace" },
+  { icons: [Route], label: "Intercity Moving", description: "India-wide transport" },
+  { icons: [Plane], label: "International Moving", description: "Worldwide relocation" },
+  { icons: [Truck], label: "Commercial Transport", description: "Full truck booking" },
 ];
 
 export function Hero() {
@@ -38,13 +46,12 @@ export function Hero() {
             </span>
           </div>
           <h1>
-            Packers &amp;
-            <br /> Movers{" "}
+            Packers &amp; Movers
             <span className="home-headline-accent">
               Across <em>India</em>
             </span>
           </h1>
-          <p className="home-hero-tagline">Move Smarter. Live Better.</p>
+          <p className="home-hero-tagline">Your reliable logistics partner.</p>
           <ul className="home-benefits">
             <li>
               <ShieldCheck aria-hidden="true" /> Safe &amp; Secure
@@ -58,9 +65,9 @@ export function Hero() {
           </ul>
 
           <div className="home-hero-actions">
-            <Link to="/enquiry" className="glossy-button home-quote">
-              Get Free Quote <ArrowRight aria-hidden="true" />
-            </Link>
+            <a href="/enquiry" className="glossy-button home-quote">
+              Get Instant Quote <ArrowRight aria-hidden="true" />
+            </a>
             <Link to="/" hash="recent-moves" className="home-moves-link">
               <span>
                 <Images aria-hidden="true" />
@@ -79,20 +86,30 @@ export function Hero() {
             <ArrowRight size={17} aria-hidden="true" />
           </Link>
         </div>
-        <div className="home-service-panel">
+        <section className="home-service-panel" aria-labelledby="home-service-title">
+          <h2 id="home-service-title">What do you need today?</h2>
           <p className="home-location">
             <MapPin aria-hidden="true" />
-            From Haridwar to Anywhere in India
+            Move anything, anywhere in India and beyond.
           </p>
           <div className="home-service-links">
-            {services.map(({ icon: Icon, label, slug }) => (
-              <Link key={slug} to="/services/$service" params={{ service: slug }}>
-                <Icon aria-hidden="true" />
-                <span>{label}</span>
+            {services.map(({ icons, label, description, isNew }) => (
+              <Link key={label} to="/enquiry" search={{ service: label }}>
+                {isNew && <span className="home-service-new">NEW</span>}
+                <span className="home-service-icons">
+                  {icons.map((Icon, index) => (
+                    <Icon key={index} aria-hidden="true" />
+                  ))}
+                </span>
+                <span className="home-service-name">{label}</span>
+                <span className="home-service-description">{description}</span>
               </Link>
             ))}
           </div>
-        </div>
+          <a href="/enquiry" className="glossy-button home-quote home-panel-quote">
+            Get Instant Quote <ArrowRight aria-hidden="true" />
+          </a>
+        </section>
       </div>
     </section>
   );

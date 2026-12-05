@@ -196,17 +196,17 @@
 
 .home-premium-letter svg {
   position: absolute;
-  inset: auto auto 64% 84%;
-  width: 1em;
-  height: 1em;
+  inset: auto auto 82% 50%;
+  width: .82em;
+  height: .82em;
   color: var(--home-violet);
-  transform: rotate(12deg);
+  transform: translateX(-50%) rotate(12deg);
   stroke-width: 1.6;
 }
 
 .home-hero h1 {
   margin: 0;
-  font: italic 900 clamp(2.5rem, 8.3vw, 5rem)/.91 var(--font-sans);
+  font: italic 900 clamp(2.15rem, 7.9vw, 4.75rem)/1.02 var(--font-sans);
   letter-spacing: -.075em;
 }
 
@@ -400,7 +400,7 @@
   .home-corner-top { inset: -12vw auto auto -11vw; width: 26vw; height: 23vw; }
   .home-corner-bottom { inset: auto -6vw -13vw auto; width: 61vw; height: 20vw; box-shadow: 0 -1.6vw 0 #711bfa; }
   .home-hero-eyebrow { font-size: clamp(1.7rem, 2.45vw, 2.45rem); }
-  .home-hero h1 { font-size: clamp(3.5rem, 6.45vw, 6.25rem); line-height: .88; letter-spacing: -.06em; }
+  .home-hero h1 { font-size: clamp(3.5rem, 5.8vw, 5.9rem); line-height: .98; letter-spacing: -.06em; }
   .home-hero-tagline { font-size: clamp(1.35rem, 2.02vw, 2rem); }
   .home-benefits { gap: 1.35vw; padding: .65vw 1.15vw; font-size: clamp(.8rem, .98vw, 1rem); border-radius: 99px; }
   .home-benefits li { gap: .4vw; }
@@ -496,4 +496,74 @@
   inset: 0;
   border-radius: inherit;
   box-shadow: inset 0 1px 0 #fff9;
+}
+
+.home-service-panel h2 {
+  margin: 0;
+  font-size: clamp(1.15rem, 2vw, 1.7rem);
+  font-weight: 800;
+  letter-spacing: -.04em;
+}
+
+.home-service-links a {
+  position: relative;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: .3rem;
+  min-height: auto;
+  padding: clamp(.65rem, 1.2vw, 1rem);
+  text-align: left;
+  border-color: #fff9;
+  background: linear-gradient(145deg, #fbf8ffce, #eadcffce);
+  box-shadow: inset 0 1px 0 #fff9, 0 6px 14px -11px #4e168c66;
+  transition: border-color 160ms ease, background-color 160ms ease;
+}
+
+.home-service-links a:hover {
+  border-color: #9b70e3;
+}
+
+.home-service-links span {
+  max-width: none;
+}
+
+.home-service-icons {
+  display: flex;
+  gap: .4rem;
+  align-items: center;
+  min-height: 1.85rem;
+  margin-bottom: .12rem;
+}
+
+.home-service-name {
+  line-height: 1.2;
+}
+
+.home-service-description {
+  font-size: clamp(.72rem, 1.02vw, .87rem);
+  font-weight: 500;
+  line-height: 1.25;
+  color: #594b6e;
+}
+
+.home-service-new {
+  position: absolute;
+  top: .48rem;
+  right: .42rem;
+  padding: .22rem .4rem;
+  border-radius: 99px;
+  background: #5222bb;
+  color: white;
+  font-size: .6rem;
+  font-weight: 800;
+  letter-spacing: .025em;
+}
+
+.home-service-links a:has(.home-service-new) .home-service-icons {
+  margin-top: .52rem;
+}
+
+.home-panel-quote {
+  justify-content: center;
+  border-radius: .85rem;
 }

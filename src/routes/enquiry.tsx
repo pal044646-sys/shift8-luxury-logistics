@@ -7,6 +7,10 @@ import { Footer } from "@/components/site/Footer";
 import { CheckCircle2, Send } from "lucide-react";
 
 export const Route = createFileRoute("/enquiry")({
+  validateSearch: (search: Record<string, unknown>): { service?: string } =>
+    typeof search.service === "string" && SERVICES.includes(search.service)
+      ? { service: search.service }
+      : {},
   head: () => ({
     meta: [
       { title: "Get a Free Moving Quote — Zymar Movers & Packers" },
@@ -37,10 +41,20 @@ const SERVICES = [
   "Bike Transport",
   "Storage",
   "Packing Only",
+  "Mini Truck",
+  "Send Parcel",
+  "Car & Bike Transport",
+  "International Moving",
+  "Commercial Transport",
   "Other",
 ];
 
 function EnquiryPage() {
+  const { service } = Route.useSearch();
+  return <EnquiryForm key={service ?? ""} initialService={service ?? ""} />;
+}
+
+function EnquiryForm({ initialService }: { initialService: string }) {
   const send = useServerFn(submitEnquiry);
   const [loading, setLoading] = useState(false);
   const [done, setDone] = useState(false);
@@ -49,7 +63,7 @@ function EnquiryPage() {
     name: "",
     phone: "",
     email: "",
-    service_type: "",
+    service_type: initialService,
     from_location: "",
     to_location: "",
     move_date: "",
@@ -88,7 +102,7 @@ function EnquiryPage() {
             </h1>
             <p className="text-foreground/70 max-w-xl mx-auto">
               Fill this quick form — our team will call you back to confirm the best price and
-              schedule for your move anywhere in India.
+              schedule for your requested service.
             </p>
           </div>
 
@@ -132,8 +146,14 @@ function EnquiryPage() {
                 onChange={(v) => upd("email", v)}
               />
               <div>
-                <label className="block text-sm text-foreground/70 mb-1.5">Service Type</label>
+                <label
+                  htmlFor="enquiry-service"
+                  className="block text-sm text-foreground/70 mb-1.5"
+                >
+                  Service Type
+                </label>
                 <select
+                  id="enquiry-service"
                   value={form.service_type}
                   onChange={(e) => upd("service_type", e.target.value)}
                   className="w-full bg-transparent border border-foreground/20 rounded-xl px-4 py-3 text-foreground focus:outline-none focus:border-red"
