@@ -162,7 +162,7 @@
   gap: 1.75rem;
   max-width: 96rem;
   margin-inline: auto;
-  padding: 7.25rem 5% 2.75rem;
+  padding: calc(7.25rem + env(safe-area-inset-top, 0px)) 5% 2.75rem;
 }
 
 .home-hero-eyebrow {
@@ -192,16 +192,34 @@
 .home-premium-letter {
   position: relative;
   display: inline-block;
+  line-height: 1.08;
+  vertical-align: baseline;
+  overflow: visible;
 }
 
 .home-premium-letter svg {
   position: absolute;
-  inset: auto auto 82% 50%;
+  top: -.72em;
+  left: 50%;
+  display: block;
   width: .82em;
   height: .82em;
   color: var(--home-violet);
   transform: translateX(-50%) rotate(12deg);
   stroke-width: 1.6;
+}
+
+@media (max-width: 1049px) {
+  .home-hero-layout {
+    padding-top: calc(6.25rem + env(safe-area-inset-top, 0px));
+  }
+
+  .home-hero-eyebrow {
+    /* Reserve crown space in the layout, even when the mobile font scales. */
+    padding-top: .9em;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
 }
 
 .home-hero h1 {
